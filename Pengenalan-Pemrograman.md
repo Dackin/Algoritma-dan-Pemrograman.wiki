@@ -126,8 +126,59 @@ Tipe data memiliki banyak jenis yang dibedakan berdasarkan fungsi penyimpanannya
 | **bool** | 1 | Logika Benar/Salah | `true`, `false` |
 
 ### Identifier
+adalah Nama dari suatu variable, fungsi, structure, dan lain-lain. untuk cara menulis memiliki aturan:
+
+Aturan penamaan identifier:
+
+* Identifier tidak boleh mempunyai 2 nama yang sama seperti 2 variable namanya sama maupun dengan nama fungsi
+* Identifier bukan merupakan [keyword]().
+* Identifier hanya boleh terdiri dari huruf lowercase, huruf uppercase, digit, dan simbol underscore ( _ ).
+* Identifier tidak boleh mengandung whitespace.
+* Identifier harus dimulai dengan huruf atau simbol underscore. Tidak boleh dimulai dengan digit/angka.
+* Bersifat case-sensitive, artinya identifier variable berbeda dengan vAriaBle.
 
 ### Penulisan Variable
+Cara mendeklarasikan variable adalah:
+```
+<tipe_data> <identifier>;
+```
+
+Contoh:
+```cpp
+int x;
+```
+
+untuk menulis lebih dari satu variable:
+```
+<tipe_data> <identifier1>, <identifier2> <dst..>;
+```
+
+contoh:
+```cpp
+int x, y;
+```
+Kita juga dapat menginisialisasi nilai variable pada awal deklarasi
+```
+<tipe_data> <identifier> = <nilai_awal>;
+```
+
+contoh:
+```cpp
+int x = 10;
+```
+
+untuk mengubah atau mengisi suatu nilai dapat ditulis
+```
+<tipe_data> <identifier>;
+<identifier> = nilai;
+```
+
+contoh:
+```cpp
+int x;
+x = 10;
+```
+
 
 ### Konstanta dan Literal
 
