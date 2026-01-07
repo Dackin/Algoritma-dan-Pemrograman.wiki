@@ -10,7 +10,7 @@ Setelah mengdownload MingW installer, dapat diikuti prosesnya. Pada saat menu me
 
 Untuk verifikasi jika compiler berhasil diinstall, buka terminal lewat Windows + R, isi cmd untuk membuka terminal, lalu jalankan
 
-```
+```bash
 gcc --version
 ```
 
@@ -29,7 +29,7 @@ Dalam suatu program, **Statement** atau pernyataan adalah instruksi yang memilik
 ## Program Pertama
 Ayo kita coba menulis program terkenal untuk memulai belajar pemrograman
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -43,7 +43,7 @@ int main(){
 Coba kita perhatikan kode di atas, kode itu memiliki bagian-bagian di dalamnya
 
 ### Header
-```
+```cpp
 #include <iostream>
 using namespace std;
 ```
@@ -53,7 +53,7 @@ using namespace std;
 * `using namespace std;` -> menghilangkan prefix std:: dalam penulisan kode
 
 ### Function
-```
+```cpp
 int main(){
     
 }
@@ -68,7 +68,7 @@ int main(){
 **Whitespace** adalah bagian kosong dalam kode bisa berisi spasi atau barisan kosong yang akan _diskip_ oleh kode.
 
 ### Statement
-```
+```cpp
 cout << "Hello, World!";
 retrun 0;
 ```
@@ -78,11 +78,29 @@ Sepertinya sudah dibahas di awal-awal tadi kalo statement adalah perintah/instru
 * `return 0;` -> keluar dari fungsi main
 
 ### Comment
-Seperti artinya yaitu komentar adalah tulisan yang tidak akan dieksekusi dalam program, meskipun begitu komentar sangat penting dalam program untuk dapat menambahkan penjelasan dari setiap statement yang kita tulis atau bagaimana cara algoritma kode kita berjalan 
+Seperti artinya yaitu komentar adalah tulisan yang tidak akan dieksekusi dalam program, meskipun begitu komentar sangat penting dalam program untuk dapat menambahkan penjelasan dari setiap statement yang kita tulis atau bagaimana cara algoritma kode kita berjalan. contoh penulisan komentar:
+
+```cpp
+//ini adalah komentar
+```
+
+```cpp
+/*
+ini juga adalah komentar
+tapi ini bisa banyak baris
+*/
+```
 
 ## Variable
+secara sederhana variable adalah tempat menampung suatu data atau nilai pada memori yang memiliki nilai yang dapat berubah-ubah selama program berjalan. Variable memiliki banyak jenis dan fungsi yang berbeda-beda seperti contohnya tipe data integer dapat menyimpan angka.
+
+Variabel dapat dianalogikan sebagai sebuah gelas. Gelas dalam hal ini disebut sebagai variabel. Pada umumnya, gelas digunakan untuk menampung cairan. Dalam hal ini cairan adalah tipe datanya. Kemudian, contoh dari cairan adalah air, yakni dalam hal ini data yang akan disimpan oleh gelas.
 
 ### Tipe Data Dasar
+
+### Identifier
+
+### Penulisan Variable
 
 ### Konstanta dan Literal
 
