@@ -196,7 +196,14 @@ const int nilai_max = 100;
 const float PI = 3.14;
 const float g = 9.8;
 ```
-Kita dapat menuliskan suatu nilai konstan ke dalam sebuah variable dengan menambahkan keyword const yang berarti konstan dimana nilai dari variable ini tidak dapat diubah oleh program
+Kita dapat menuliskan suatu nilai konstan ke dalam sebuah variable dengan menambahkan keyword const yang berarti konstan dimana nilai dari variable ini tidak dapat diubah oleh program.
+
+bagaimana jika kita coba ubah di dalam program?
+```cpp
+const int nilai max = 100;
+nilai max = 90; //error
+```
+jika kita mecoba untuk merubah suatu variable constant di dalam program maka program akan error.
 
 ## Input dan Output
 
