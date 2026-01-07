@@ -138,7 +138,7 @@ Aturan penamaan identifier:
 * Bersifat case-sensitive, artinya identifier variable berbeda dengan vAriaBle.
 
 ### Penulisan Variable
-Cara mendeklarasikan variable adalah:
+**Cara mendeklarasikan variable adalah**
 ```
 <tipe_data> <identifier>;
 ```
@@ -148,7 +148,7 @@ Contoh:
 int x;
 ```
 
-untuk menulis lebih dari satu variable:
+**untuk menulis lebih dari satu variable**
 ```
 <tipe_data> <identifier1>, <identifier2> <dst..>;
 ```
@@ -157,7 +157,7 @@ contoh:
 ```cpp
 int x, y;
 ```
-Kita juga dapat menginisialisasi nilai variable pada awal deklarasi
+**Kita juga dapat menginisialisasi nilai variable pada awal deklarasi**
 ```
 <tipe_data> <identifier> = <nilai_awal>;
 ```
@@ -167,7 +167,7 @@ contoh:
 int x = 10;
 ```
 
-untuk mengubah atau mengisi suatu nilai dapat ditulis
+**untuk mengubah atau mengisi suatu nilai dapat ditulis**
 ```
 <tipe_data> <identifier>;
 <identifier> = nilai;
@@ -179,8 +179,24 @@ int x;
 x = 10;
 ```
 
-
 ### Konstanta dan Literal
+Istilah konstanta merujuk pada suatu nilai tetap, tidak dapat berubah/diubah bahkan oleh program itu sendiri. Literal adalah konstanta yang nilainya kita tulis secara eksplisit pada kode.
+
+Coba lihat kode ini:
+```cpp
+int nilai_max = 100;
+float PI = 3.14;
+float g = 9.8;
+```
+
+kode di atasbukan merupakan konstanta karena nilainya dapat kita ubah-ubah, ada cara untuk dapat menuliskan nilai konstan yaitu:
+
+```cpp
+const int nilai_max = 100;
+const float PI = 3.14;
+const float g = 9.8;
+```
+Kita dapat menuliskan suatu nilai konstan ke dalam sebuah variable dengan menambahkan keyword const yang berarti konstan dimana nilai dari variable ini tidak dapat diubah oleh program
 
 ## Input dan Output
 
