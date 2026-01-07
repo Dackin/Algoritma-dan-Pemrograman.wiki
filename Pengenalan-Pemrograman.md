@@ -206,6 +206,20 @@ nilai max = 90; //error
 jika kita mecoba untuk merubah suatu variable constant di dalam program maka program akan error.
 
 ## Input dan Output
+Tentu kita tidak mau program kita selalu harus kita ubah penulisan kodenya saat kita ingin mengganti suatu nilai. Maka dari itu kita dapat membuatnya interaktif dengan menambahkan fungsi input dalam program kita. Disini kita akan menggunakan fungsi input bawaan library iostream jadi kita harus menambahkannya pada header kita untuk menggunakannya.
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main(){
+    int x;
+    cin >> x;
+    return 0;
+}
+```
+
+jika kita lihat ada keyword baru yang ditulis pada kode di atas yaitu `cin >> x;` simpelnya `cin` adalah keyword pemanggil fungsi input untuk mengisi nilai dari variable x. Lalu `>>` itu apa? itu emang harus dari yang buat mau ada simbol `>>` nya yaudah tulis aja.
 
 ### Input
 
