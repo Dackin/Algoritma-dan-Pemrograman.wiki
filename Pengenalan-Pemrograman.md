@@ -245,9 +245,39 @@ okeh sekarang ada line baru `cout << "Nilai x adalah " << x;` dan disini ada `co
 adalah cara mengoperasikan suatu nilai maupun kondisi dalam suatu program.
 
 ### Operator Assignment
+operator ini sudah kita gunakan dari tadi tau, ya itu adalah `=` dan hanya `=` yang dapat menjadi operator assignment 
 
 ### Operator Aritmatika
+| Simbol | Keterangan | Contoh Penggunaan |
+| :---: | :--- | :--- |
+| `+` | Penjumlahan | `10 + 5 = 15` |
+| `-` | Pengurangan | `10 - 5 = 5` |
+| `*` | Perkalian | `10 * 5 = 50` |
+| `/` | Pembagian | `10 / 2 = 5` |
+| `%` | Sisa Bagi (Modulus) | `10 % 3 = 1` |
 
 ### Operator Increment dan Decrement
+| Simbol | Keterangan | Ekuivalen Dengan |
+| :---: | :--- | :--- |
+| `++` | Increment (Tambah 1) | `a = a + 1` |
+| `--` | Decrement (Kurang 1) | `a = a - 1` |
+| `+=` | Tambah lalu simpan | `a += 5` → `a = a + 5` |
+| `-=` | Kurang lalu simpan | `a -= 5` → `a = a - 5` |
+| `*=` | Kali lalu simpan | `a *= 2` → `a = a * 2` |
+| `/=` | Bagi lalu simpan | `a /= 2` → `a = a / 2` |
 
 ### Operator Relasional dan Logika
+| Simbol | Keterangan | Contoh (Jika a=5, b=3) |
+| :---: | :--- | :--- |
+| `==` | Sama dengan | `a == b` (False) |
+| `!=` | Tidak sama dengan | `a != b` (True) |
+| `>` | Lebih besar dari | `a > b` (True) |
+| `<` | Lebih kecil dari | `a < b` (False) |
+| `>=` | Lebih besar atau sama dengan | `a >= 5` (True) |
+| `<=` | Lebih kecil atau sama dengan | `a <= 5` (True) |
+
+| Simbol | Keterangan | Contoh Logika |
+| :---: | :--- | :--- |
+| `&&` | **AND** (Dan) - Keduanya harus benar | `true && false` → **False** |
+| `\|\|` | **OR** (Atau) - Salah satu benar cukup | `true \|\| false` → **True** |
+| `!` | **NOT** (Pembalik) - Membalik nilai | `!true` → **False** |
