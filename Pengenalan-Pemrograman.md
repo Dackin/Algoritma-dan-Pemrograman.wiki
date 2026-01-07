@@ -49,11 +49,13 @@ using namespace std;
 ```
 **Header** adalah bagian paling atas atau awal dari suatu prgoram makanya dinamakan header, jadi pada bagian ini digunakan untuk menambahkan library(fungsi kode yang sudah ada) yang dibutuhkan dalam program kita atau dapat disebut juga **preprocessor**
 
+* `include <iostream` -> memanggil library iostream
+* `using namespace std;` -> menghilangkan prefix std:: dalam penulisan kode
+
 ### Function
 ```
 int main(){
-    cout << "Hello, World!";
-    return 0;
+    
 }
 ```
 **Function** adalah bagian dimana kode kita akan berjalan di dalam C++. kode pertama akan dijalankan pada fungsi `Main()`. Namun kita juga dapat menambahkan fungsi lain di luar fungsi `main()`
@@ -66,6 +68,14 @@ int main(){
 **Whitespace** adalah bagian kosong dalam kode bisa berisi spasi atau barisan kosong yang akan _diskip_ oleh kode.
 
 ### Statement
+```
+cout << "Hello, World!";
+retrun 0;
+```
+Sepertinya sudah dibahas di awal-awal tadi kalo statement adalah perintah/instruksi apa yang harus kode kita lakukan. semua **Statement** di C++ harus di akhiri dengan `;` 
+
+* `cout << "Hello, WOrld!";` -> mengeprint kalimat bertuliskan **Hello, World!**
+* `return 0;` -> keluar dari fungsi main
 
 ### Comment
 
