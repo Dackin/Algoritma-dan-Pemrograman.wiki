@@ -242,6 +242,7 @@ int main(){
 okeh sekarang ada line baru `cout << "Nilai x adalah " << x;` dan disini ada `cout` yaitu fungsi untuk output dan `<<` adalah bagian dari penulisan fungsinya juga.
 
 ## Operator
+adalah cara mengoperasikan suatu nilai maupun kondisi dalam suatu program.
 
 ### Operator Assignment
 
