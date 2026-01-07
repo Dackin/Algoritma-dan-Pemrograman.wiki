@@ -78,6 +78,7 @@ Sepertinya sudah dibahas di awal-awal tadi kalo statement adalah perintah/instru
 * `return 0;` -> keluar dari fungsi main
 
 ### Comment
+Seperti artinya yaitu komentar adalah tulisan yang tidak akan dieksekusi dalam program, meskipun begitu komentar sangat penting dalam program untuk dapat menambahkan penjelasan dari setiap statement yang kita tulis atau bagaimana cara algoritma kode kita berjalan 
 
 ## Variable
 
