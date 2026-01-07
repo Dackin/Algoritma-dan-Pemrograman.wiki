@@ -97,6 +97,19 @@ secara sederhana variable adalah tempat menampung suatu data atau nilai pada mem
 Variabel dapat dianalogikan sebagai sebuah gelas. Gelas dalam hal ini disebut sebagai variabel. Pada umumnya, gelas digunakan untuk menampung cairan. Dalam hal ini cairan adalah tipe datanya. Kemudian, contoh dari cairan adalah air, yakni dalam hal ini data yang akan disimpan oleh gelas.
 
 ### Tipe Data Dasar
+Tipe data memiliki banyak jenis yang dibedakan berdasarkan fungsi penyimpanannya dari menampung angka bulat, angka desimal, dan huruf/simbol.
+
+**Tipe Data Bilangan Bulat**
+| Tipe Data          | Memory | Jangkauan Nilai |
+|--------------------|:------:|-----------------|
+| short              |    2   | -2^15 - 2^15-1  |
+| unsigned short     |   2-4  | 0 - 2^16-1      |
+| int                |    4   | -2^31 - 2^31-1  |
+| unsigned int       |    4   | 0 - 2^32-1      |
+| long               |    4   | -2^31 - 2^31-1  |
+| unsigned long      |    4   | 0 - 2^32-1      |
+| long long          |    8   | -2^63 - 2^63-1  |
+| unsigned long long |    8   | 0 - 2^64-1      |
 
 ### Identifier
 
