@@ -131,7 +131,7 @@ adalah Nama dari suatu variable, fungsi, structure, dan lain-lain. untuk cara me
 Aturan penamaan identifier:
 
 * Identifier tidak boleh mempunyai 2 nama yang sama seperti 2 variable namanya sama maupun dengan nama fungsi
-* Identifier bukan merupakan [keyword]().
+* Identifier bukan merupakan [keyword](https://en.cppreference.com/w/cpp/keywords.html).
 * Identifier hanya boleh terdiri dari huruf lowercase, huruf uppercase, digit, dan simbol underscore ( _ ).
 * Identifier tidak boleh mengandung whitespace.
 * Identifier harus dimulai dengan huruf atau simbol underscore. Tidak boleh dimulai dengan digit/angka.
