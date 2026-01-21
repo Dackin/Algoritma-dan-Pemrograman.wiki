@@ -55,3 +55,107 @@ Jika kondisi tersebut bernilai **TRUE (1)**, Program akan menjalankan kode di da
 
 Sebaliknya jika kondisi tersebut bernilai **FALSE (0)**, kode di bawah else lah yang akan dijalankan.
 
+## If - Else - If
+```cpp
+if (<Ekspresi/Kondisi>) {
+
+    // Kode yang akan dieksekusi jika kondisi tersebut benar
+
+}else if (<Ekspresi/Kondisi>) {
+
+    // Kode yang akan dieksekusi jika kondisi tersebut salah
+
+}
+// Boleh menambahkan else{} apabila perlu
+```
+
+Cara kerja percabangan if-else yaitu memeriksa kondisi dalam if.
+Jika kondisi tersebut bernilai **TRUE (1)**, Program akan menjalankan kode di dalam bracket if.
+
+Apabila kondisi pertama tidak memenuhi, maka ia akan memerika kondisi didalam else-if, apabila bernilai **TRUE (1)**, maka ia akan menjalankan perintah dalam bracket tersebut, apabila tidak maka ia akan menjalankan sequence selanjutnya.
+
+Apabila kita menyediakan statement else diakhir, maka ketika seluruh kondisi if dan else-if tidak memenuhi atau **FALSE (0)**, maka secara otomatis ia akan menjalankan perintah di dalam else tersebut.
+
+## Switch Case
+Selain penggunaan statement if untuk memilih diantara banyak alternatif, terdapat pula statement switch yang memiliki fungsi yang sama, untuk memilih diantara banyak alternatif berdasarkan sebuah kondisi. Kondisi pada statemen switch berisi ekspresi yang dapat menggunakan sebuah variable tunggal bertipe int atau char yang akan diperiksa nilainya di setiap blok case.
+
+Sintaks untuk Switch-Case:
+```cpp
+switch(ekspresi) {
+
+    case ekspresi-konstan:
+        statement;
+        break;
+
+    case ekspresi-konstan:
+        statement;
+        break;
+  
+    /* Anda bisa memiliki jumlah case sebanyak mungkin */
+
+    /* Anda harus mengakhiri blok kode Switch-Case dengan "default",
+       yaitu bagian kode yang akan dieksekusi jika tidak ada case yang memenuhi */
+
+    default: 
+        statement;
+}
+```
+Setiap blok, case harus ditambahkan statement break, karena apabila tidak maka ia akan tetap menjalankan blok case di bawahnya hingga bertemu break lain atau pada akhir blok switch.
+
+contoh:
+```cpp
+#include <stdio.h>
+
+int main()
+{
+    char platNomor;
+    printf("Masukkan huruf awal plat nomor anda: ");
+    scanf("%c", &platNomor);
+
+    switch(platNomor)
+    {
+        case 'L':
+            printf("Surabaya");
+            break;
+
+        case 'B':
+            printf("Jakarta");
+            break;
+
+        case 'D':
+            printf("Bandung");
+            break;
+
+        case 'N':
+            printf("Malang/Lumajang");
+            break;
+
+        default:
+            printf("Karakter plat nomor tidak diketahui");
+    } 
+    return 0;
+}
+```
+
+Dalam contoh di atas, ekspresi yang digunakan adalah PlatNomor, di mana case-case nya adalah, huruf plat nomor tersebut, L, B, D, N, dan sebagainya.
+
+## Operator Kondisional
+Operator kondisional mempunyai bentuk sintaks sebagai berikut:
+```
+(ekspresi/kondisi) ? (ekspresi jika TRUE) : (ekspresi jika FALSE);
+```
+Operator kondisional adalah satu-satunya operator ternary dalam bahasa C. Operator kondisional bertingkah seperti layaknya percabangan if - else. Ekspresi/kondisi yang akan dievaluasi diletakkan sebelum tanda tanya (?). Apabila menghasilkan TRUE, maka program akan mengeksekusi bagian di kiri tanda titik dua. Jika FALSE, akan mengeksekusi bagian di kanan tanda titik dua.
+
+contoh:
+```cpp
+#include <stdio.h>
+
+int main()
+{
+    int mark;
+    
+    scanf("%d", &mark);
+    printf(mark >= 75 ? "Lulus\n" : "Tidak Lulus\n");
+    return 0;
+}
+```
