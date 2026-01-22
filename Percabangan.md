@@ -157,7 +157,7 @@ int main()
     int nilai;
     
     cin >> nilai;
-    cout << (mark >= 75 ? "Lulus\n" : "Tidak Lulus\n");
+    cout << (nilai >= 75 ? "Lulus\n" : "Tidak Lulus\n");
     return 0;
 }
 ```
