@@ -104,34 +104,35 @@ Setiap blok, case harus ditambahkan statement break, karena apabila tidak maka i
 
 contoh:
 ```cpp
-#include <stdio.h>
+#include <iostream>
+using namesepace std;
 
 int main()
 {
     char platNomor;
-    printf("Masukkan huruf awal plat nomor anda: ");
-    scanf("%c", &platNomor);
+    cout << ("Masukkan huruf awal plat nomor anda: ");
+    cin >> platNomor;
 
     switch(platNomor)
     {
         case 'L':
-            printf("Surabaya");
+            cout << "Surabaya";
             break;
 
         case 'B':
-            printf("Jakarta");
+            cout << "Jakarta";
             break;
 
         case 'D':
-            printf("Bandung");
+            cout << "Bandung";
             break;
 
         case 'N':
-            printf("Malang/Lumajang");
+            cout << "Malang";
             break;
 
         default:
-            printf("Karakter plat nomor tidak diketahui");
+            cout << "Karakter plat nomor tidak diketahui";
     } 
     return 0;
 }
@@ -148,14 +149,15 @@ Operator kondisional adalah satu-satunya operator ternary dalam bahasa C. Operat
 
 contoh:
 ```cpp
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main()
 {
-    int mark;
+    int nilai;
     
-    scanf("%d", &mark);
-    printf(mark >= 75 ? "Lulus\n" : "Tidak Lulus\n");
+    cin >> nilai;
+    cout << (mark >= 75 ? "Lulus\n" : "Tidak Lulus\n");
     return 0;
 }
 ```
